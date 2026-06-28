@@ -1,0 +1,6 @@
+# Intentionally OLD/vulnerable versions to trigger Dependabot alerts.
+# DO NOT use these versions in real projects.
+flask==0.12.2
+requests==2.19.1
+jinja2==2.10
+pyyaml==3.13
